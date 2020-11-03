@@ -1,7 +1,7 @@
 {
   "name": "@ckeditor/ckeditor5-build-balloon-block",
   "version": "23.1.0",
-  "description": "The balloon editor build of CKEditor 5 with a block toolbar – the best browser-based rich text editor.",
+  "description": "The balloon editor build of CKEditor 5 with a block toolbar \u2013 the best browser-based rich text editor.",
   "keywords": [
     "wysiwyg",
     "rich text",
@@ -69,7 +69,7 @@
     "directory": "packages/ckeditor5-build-balloon-block"
   },
   "scripts": {
-    "build": "webpack --mode production",
+    "build": "node init && webpack --mode production",
     "preversion": "npm run build"
   }
 }
